@@ -1,0 +1,97 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "TagCounter",
+            "request": "launch",
+            "mainClass": "TagCounter",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "CaesarCipher",
+            "request": "launch",
+            "mainClass": "CaesarCipher",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "FindLine",
+            "request": "launch",
+            "mainClass": "FindLine",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "ZooApp",
+            "request": "launch",
+            "mainClass": "ZooApp",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "FiguresApp",
+            "request": "launch",
+            "mainClass": "FiguresApp",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "Journal",
+            "request": "launch",
+            "mainClass": "Journal",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "First",
+            "request": "launch",
+            "mainClass": "First",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "ForkJoinApp",
+            "request": "launch",
+            "mainClass": "ForkJoinApp",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "ForkJoinArraySum",
+            "request": "launch",
+            "mainClass": "ForkJoinArraySum",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "SumApp",
+            "request": "launch",
+            "mainClass": "SumApp",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "FirstLambda",
+            "request": "launch",
+            "mainClass": "FirstLambda",
+            "projectName": "1_9dbd2a7d"
+        },
+        {
+            "type": "java",
+            "name": "TranslateApp",
+            "request": "launch",
+            "mainClass": "TranslateApp",
+            "projectName": "1_9dbd2a7d",
+            "encoding": "UTF-8"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}",
+            "encoding": "UTF-8"
+        }
+    ]
+}

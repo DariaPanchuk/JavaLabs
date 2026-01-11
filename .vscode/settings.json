@@ -1,0 +1,6 @@
+{
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\Daria\\Downloads\\junit-platform-console-standalone-6.1.0-M1.jar"
+    ]
+}
